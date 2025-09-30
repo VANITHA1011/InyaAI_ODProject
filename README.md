@@ -109,4 +109,4 @@ Try the AI chat demo here: [Click to Open](https://app.inya.ai/chat-demo/ae70677
 
 
 ## Contact
-For any queries or collaboration, contact the team at: `your-email@example.com`
+For any queries or collaboration, contact the team at: `vanithanallapan@gmail.com`
